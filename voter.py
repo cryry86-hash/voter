@@ -8,9 +8,9 @@ sys.stdout.reconfigure(line_buffering=True)
 # ==============================================================================
 # OFFICIAL FORM CONFIGURATION
 # ==============================================================================
-FORM_URL = "INSERT NEW GOOGLE URL IN THIS QUOTATION MARKS"
-ENTRY_ID = "entry.1120049964"
-CHOICE_VALUE = "Kokushibo"
+FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScPSZ0IhCGmCR5nUoRXGmNJ_Jks3c1Z4m6LR_FYcVhZaTNIiA/formresponse"
+ENTRY_ID = "entry.1371348766"
+CHOICE_VALUE = "Yoriichi x Uta"
 TARGET_VOTES = 5000           
 CONCURRENT_LIMIT = 12             
 # ==============================================================================
